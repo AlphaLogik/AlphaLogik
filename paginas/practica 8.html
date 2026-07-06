@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<HTML lang="es">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-witdh, initial-scale=1.0"
+      <title></title>
+<style>
+	<style>
+        /* Fondo de la página con un tono azul sólido y limpio */
+        body {
+            background-color: #1a2a3a;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Estilos del encabezado */
+        #encabezado h1 {
+            color: #ffffff; /* Texto blanco para resaltar sobre el fondo oscuro */
+            margin-top: 20px;
+        }
+
+        /* Estilos de la barra inferior */
+        .barra-inferior {
+            background-color: #0C0173;
+            color: #ffffff;
+            padding: 15px 0;
+            text-align: center;
+            width: 100%;
+            font-family: Arial, sans-serif;
+            margin-top: 40px;
+        }
+
+        .contenedor-redes {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .enlace-red {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: opacity 0.3s ease;
+        }
+
+        .enlace-red:hover {
+            opacity: 0.8;
+        }
+
+        .enlace-red i {
+            font-size: 20px;
+        }
+		body{
+			font-family: Arial, Helvetica, sans-serif;
+			background-color: #f0f4f8;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			min-height: 100vh;
+		}
+		.contenedor{
+			background-color: white;
+			width: 400px;
+			padding: 25px;
+			border-radius: 10px;
+			box-shadow: 0 0 10px rgba(0,0,0,0.2);
+		}
+		h1{
+
+			text-align: center;
+			color: #1e3a5f;
+			margin-bottom: 20px;
+		}
+		label{
+			font-weight: bold;
+			display: block;
+			margin-top: 10px;
+		}
+		input[type="text"],
+		input[type="email"],
+		input[type="password"],
+		input[type="number"],
+		select,
+		textarea{
+			width: 100%;
+			padding: 8px;
+			margin-top: 5px;
+			border: 1px solid #ccc;
+			border-radius: 5px;
+			box-sizing: border-box;
+		}
+		textarea{
+			resize: vertical;
+		}
+		.opciones{
+			margin-top: 8px;
+		}
+		.botones{
+			text-align: center;
+			margin-top: 20px;
+		}
+		input[type="submit"],
+		input[type="reset"]{
+			background-color: #1e88e5;
+			color: white;
+			border: none;
+			padding: 10px 20px;
+			margin: 5px;
+			border-radius: 5px;
+			cursor: pointer;
+		}
+		input[type="submit"]:hover,
+		input[type="reset"]:hover{
+			background-color: #1565c0;
+		}
+        </style>
+
+
+</head>
+<body>
+
+
+<div class="contenedor">
+     <h1>Registro de Usuario</h1>
+
+     <form>
+        <label for="nombre">Nombre Completo</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+        <label for="correo">Correo Electrónico</label>
+        <input type="text" id="correo" placeholder="correo@ejemplo.com">
+
+        <label for="password">Contraseña</label>
+        <input type="text" id="password>
+
+        <label for="edad">Edad</label>
+        <input type="number" id="edad">
+
+        <label>Género</label>
+        <div class="opciones">
+            <input type="radio" name="género id="mujer">
+            <label for="mujer">Mujer</label>
+            
+            <input type="radio" name="género" id="hombre">
+            <label for="hombre">Hombre</label>
+            
+            <input type="radio" name="género" id="otro">
+            <label for="otro">Otro</label>
+         </div>
+
+        <label for="estado">Estado</label>
+        <select id="estado">
+            <option>Seleccione una opción</option>
+            <option>Ciudad de México</option>
+            <option>Jalisco</option>
+            <option>Nuevo León</option>
+            <option>Puebla</option>
+        </select>
+
+        <label for="comentarios">Comen tarios</label>
+        <textarea id="comentarios" rows="4"></textarea>
+
+<br></br>
+
+        <input type="check box" id="terminos">
+        <label for="terminos" style="display:inline;>
+             Acepto los términos y condiciones 
+        </label>
+
+        <div class="botones>
+            <input type="submit" value="Registrarse">
+            <input type="reset" value="Limpiar">
+        </div>
+
+     </form>
+
+</div>
+
+</body>
+</html>

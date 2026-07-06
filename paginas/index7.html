@@ -1,0 +1,253 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>index</title>
+    <link href="css/Estilos.css" rel="stylesheet" type="text/css">
+    <link href="../css/Estilos.css" rel="stylesheet" type="text/css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+   
+         <style>
+        /* Fondo de la página con un tono azul sólido y limpio */
+        body {
+            background-color: #1a2a3a;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Estilos de la barra inferior */
+        .barra-inferior {
+            background-color: #0C0173;
+            color: #ffffff;
+            padding: 15px 0;
+            text-align: center;
+            width: 100%;
+            font-family: Arial, sans-serif;
+            margin-top: 40px;
+        }
+
+        .contenedor-redes {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            align-items: center;
+        }
+
+        .enlace-red {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: opacity 0.3s ease;
+        }
+
+        .enlace-red:hover {
+            opacity: 0.8;
+        }
+
+        .enlace-red i {
+            font-size: 20px;
+        }
+
+        /* --- ESTILOS DE LAS CAJAS DE TEXTO PARA LAS CLASES --- */
+        .contenedor-clases {
+            background-color: transparent; 
+            width: 100%;
+            /* 2. CAMBIO AQUÍ: Reduje el ancho máximo a 480px (antes 650px) para que sean más chiquitas */
+            max-width: 480px; 
+            margin: 30px auto; /* Centra todo el bloque en la pantalla */
+            font-family: Arial, sans-serif;
+        }
+
+        .titulo-seccion {
+            text-align: center;
+            /* Se cambió el color a blanco para que resalte sobre el nuevo fondo azul oscuro */
+            color: #ffffff; 
+            margin-bottom: 30px;
+            font-size: 28px;
+            border-bottom: 2px solid #1e88e5;
+            padding-bottom: 10px;
+        }
+
+        /* Esta es la caja de texto individual para cada clase */
+        .clase-tarjeta {
+            background-color: #ffffff; 
+            border: 2px solid #1e3a5f; 
+            border-radius: 10px; 
+            padding: 20px; /* Reducido ligeramente para ajustarse al nuevo tamaño de caja */
+            margin-bottom: 25px; 
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); 
+            text-align: center;
+        }
+
+        /* Efecto cuando el usuario pasa el mouse sobre la caja de texto */
+        .clase-tarjeta:hover {
+            box-shadow: 0 6px 16px rgba(30, 58, 95, 0.3);
+            border-color: #1e88e5;
+        }
+
+        /* Título de la clase en negrita */
+        .tema-principal {
+            font-size: 18px; /* Ajustado para que quepa bien en la caja más chica */
+            color: #1e3a5f;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: block;
+            text-align: left;
+        }
+
+        /* Caja de la imagen */
+        .imagen-clase {
+            width: 100%;
+            max-height: 180px; /* Ajustada la altura para mantener proporción */
+            object-fit: cover;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+        }
+
+        /* Texto descriptivo dentro de la caja */
+        .descripcion {
+            color: #4a5568;
+            font-size: 13.5px; /* Un poquito más chica para que el formato sea ideal */
+            line-height: 1.5;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        /* Botón de acción al final de la caja */
+        .boton-iniciar {
+            background-color: #1e88e5;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.2s ease;
+        }
+
+        .boton-iniciar:hover {
+            background-color: #1565c0;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="encabezado">
+        <center>
+<center><h1 style="color: #1D0776;">ALPHA LOGIK</h1></center>
+        </center>
+    </div>
+
+    <div id="menu">
+        <nav>
+            <ul class="menu-principal">
+				<li class="dropdown"><a href="file:///D:/sitio/paginas/practica%209.html">Ingresar</a>
+			</li>
+			<li class="dropdown"><a href="file:///D:/sitio/paginas/practica%208.html">Registrar</a>
+            </li>
+                <li><a href="../index.html">Inicio</a></li>	
+                <li class="dropdown"><a href="file:///D:/sitio/paginas/index11.html">Soporte</a>
+                    <ul class="submenu">	
+                        <li><a href="index2.htm">Presencial</a></li>
+                        <li><a href="index3.html#">Distancia</a></li>
+                    </ul>
+                </li>
+                
+                <li class="dropdown"><a href="file:///D:/sitio/paginas/index12.html">Mantenimiento</a>
+                    <ul class="submenu">
+                        <li><a href="index4.html#">Correctivo</a></li>
+                        <li><a href="file:///D:/sitio/paginas/index5.html">Preventivo</a></li>
+                        <li><a href="file:///D:/sitio/paginas/index6.html">Predictivo</a></li>
+                    </ul>	
+                </li>
+        
+                <li class="dropdown"><a href="file:///D:/sitio/paginas/index13.html">Asesorias</a>
+                    <ul class="submenu">
+                        <li><a href="file:///D:/sitio/paginas/index7.html">Clases</a></li>
+                        <li><a href="file:///D:/sitio/paginas/index8.html">Cursos</a></li>
+                    </ul>	
+                </li>
+                    
+                <li class="dropdown"><a href="file:///D:/sitio/paginas/index14.html">Ventas</a>
+                    <ul class="submenu">
+                        <li><a href="file:///D:/sitio/paginas/index9.html">Hardware</a></li>
+                        <li><a href="file:///D:/sitio/paginas/index10.html">Software</a></li>
+                    </ul>	
+                </li>
+                        
+                <li class="dropdown"><a href="#">Contacto</a>
+                    <ul class="submenu"> 
+                        <li><a href="file:///D:/sitio/paginas/index15.html">Nosotros</a></li>
+                        <li><a href="file:///D:/sitio/paginas/index16.html">Ubicacion</a></li>
+                        <li><a href="file:///D:/sitio/paginas/index17.html">Sucursales</a></li>	
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </div>
+	
+    <div class="contenedor-clases">
+        <h2 class="titulo-seccion">Nuestros Cursos y Clases</h2>
+
+        <div class="clase-tarjeta">
+            <span class="tema-principal">Mantenimiento Preventivo Casero</span>
+            <img src="D:\sitio\imagenes\mant.preventivo.png" alt="Mantenimiento Preventivo" class="imagen-clase">
+            <div class="descripcion">
+                Cómo limpiar correctamente el hardware (teclado, pantalla, ventiladores) y optimizar el sistema operativo (eliminar archivos temporales, desinstalar programas innecesarios).
+            </div>
+            <button class="boton-iniciar">Iniciar clase</button>
+        </div>
+
+        <div class="clase-tarjeta">
+            <span class="tema-principal">Seguridad Digital Básica</span>
+            <img src="D:\sitio\imagenes\seguridad digital.png" alt="Seguridad Digital" class="imagen-clase">
+            <div class="descripcion">
+                Cómo identificar correos sospechosos (phishing), uso correcto de contraseñas, instalación de antivirus y navegación segura en internet.
+            </div>
+            <button class="boton-iniciar">Iniciar clase</button>
+        </div>
+
+        <div class="clase-tarjeta">
+            <span class="tema-principal">Respaldo y Almacenamiento en la Nube</span>
+            <img src="D:\sitio\imagenes\respaldo digital.png" alt="Respaldo y Almacenamiento en la Nube" class="imagen-clase">
+            <div class="descripcion">
+                Uso de herramientas como Google Drive, OneDrive o Dropbox para proteger archivos personales y evitar la pérdida de información.
+            </div>
+            <button class="boton-iniciar">Iniciar clase</button>
+        </div>
+
+        <div class="clase-tarjeta">
+            <span class="tema-principal">Soporte Técnico a Distancia (Remoto)</span>
+            <img src="D:\sitio\imagenes\s.a distancia.png" alt="Soporte Técnico a Distancia" class="imagen-clase">
+            <div class="descripcion">
+                Uso de herramientas como AnyDesk o TeamViewer, protocolos de atención al cliente, diagnóstico por software y solución de errores del sistema de forma remota.
+            </div>
+            <button class="boton-iniciar">Iniciar clase</button>
+        </div>
+    </div>
+
+    <footer class="barra-inferior">
+        <div class="contenedor-redes">
+            <a href="https://www.instagram.com/alpha_logik?igsh=MTA1MnVzN3J5NXdkcA==" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a href="https://www.tiktok.com/@alpha.logik?_r=1&_t=ZS-97T8jz4xpob" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <i class="fab fa-tiktok"></i> TikTok
+            </a>
+            <a href="https://youtube.com/@alphalogik?si=iC6ZOK4jHzOwPgto" target="_blank" rel="noopener noreferrer" class="enlace-red">
+                <i class="fab fa-youtube"></i> YouTube
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
